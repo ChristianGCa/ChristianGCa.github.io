@@ -65,7 +65,7 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em}
 .button-light{background:var(--acid);color:var(--ink)}.button-light:hover{background:#eff7d5}
 .project-source{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:700;border-bottom:1px solid #9eb5ae;padding-bottom:3px}
 .project-source:hover{color:var(--acid)}.project-source svg{width:16px;height:16px}
-.editor-art{min-width:0;display:flex;align-items:center;padding:28px;background:#1c342f}
+.editor-art{min-width:0;display:flex;flex-direction:column;justify-content:center;gap:20px;padding:28px;background:#1c342f}
 .editor-art img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 16px 38px rgba(0,0,0,.25)}
 .project-list{margin-top:24px}.project-row{display:grid;grid-template-columns:190px minmax(0,1fr) 56px;gap:28px;align-items:start;padding:37px 0;border-bottom:1px solid #c9cfc6}
 .project-row-visual{grid-template-columns:190px minmax(0,1fr) minmax(220px,300px) 56px}
