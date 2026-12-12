@@ -1,144 +1,221 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f3f7f5">
-  <meta name="description" content="Christian Gabriel Candeloni, desenvolvedor full stack e backend júnior. APIs em Java, Python e Node.js, interfaces em React e TypeScript, projetos em produção com testes, CI e deploy. Região de Ijuí/RS ou remoto.">
+  <meta name="theme-color" content="#ffc20e">
+  <meta name="description" content="Christian Gabriel Candeloni, desenvolvedor backend júnior. Java, Spring Boot e integração de sistemas via APIs e webhooks. Estudando TypeScript e Node.js. Região de Ijuí/RS ou remoto.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Christian Gabriel Candeloni | Desenvolvedor full stack e backend júnior">
-  <meta property="og:description" content="APIs e integrações em Java e Python. Projetos em produção com React, Fastify e Redis.">
+  <meta property="og:title" content="Christian Gabriel Candeloni | Desenvolvedor backend júnior">
+  <meta property="og:description" content="Integração de sistemas com Java e Spring Boot. Projetos publicados com React e TypeScript.">
   <meta property="og:url" content="https://christiangca.github.io/">
-  <title>Christian Gabriel Candeloni | Desenvolvedor full stack e backend júnior</title>
+  <title>Christian Gabriel Candeloni | Desenvolvedor backend júnior · Java e integração de sistemas</title>
+  <script>
+    // Antes do CSS, para a página não piscar no tema errado.
+    (function () {
+      var root = document.documentElement, saved = null;
+      root.classList.add('js');
+      try { saved = localStorage.getItem('tema'); } catch (e) {}
+      if (saved !== 'light' && saved !== 'dark') saved = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      root.dataset.theme = saved;
+    })();
+  </script>
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400..900&family=Overpass+Mono:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="site-header">
     <div class="header-inner wrap">
-      <a class="brand" href="#inicio" aria-label="Christian Candeloni, início">CGC<span>.</span></a>
+      <a class="brand" href="#inicio">Christian Candeloni</a>
       <nav aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
-      <a class="header-link" href="https://www.linkedin.com/in/christian-gabriel-candeloni/" target="_blank" rel="noopener noreferrer">LinkedIn <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M6 4h10v10"/></svg></a>
+      <button class="theme-toggle" type="button" aria-label="Ativar modo escuro">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.500V22M2 12h2.500M19.5 12H22M4.9 4.900l1.8 1.800M17.3 17.300l1.8 1.800M19.1 4.900l-1.8 1.800M6.7 17.300l-1.8 1.8"/></svg>
+      </button>
     </div>
   </header>
+
   <main id="conteudo">
-    <section class="hero wrap" id="inicio" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="status">Buscando vaga júnior full stack ou backend</p>
-        <h1 id="hero-title">Software que <em>funciona</em> no mundo real.</h1>
-        <p class="hero-description">Sou Christian Gabriel Candeloni, desenvolvedor full stack e backend júnior. Construo APIs em Java, Python e Node.js e interfaces em React e TypeScript, e levo o projeto até a produção com testes automatizados, CI, Docker e deploy. No estágio na Mérito Engenharia de Software, automatizei por webhooks a integração entre dois sistemas que a equipe usava no dia a dia.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#projetos">Ver projetos <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></a>
-          <a class="text-link" href="mailto:christiangca.dev@gmail.com">christiangca.dev@gmail.com <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></a>
-        </div>
-      </div>
-      <figure class="hero-portrait">
-        <img src="img/perfil1.webp" width="454" height="454" alt="Christian Gabriel Candeloni em seu ambiente de trabalho" fetchpriority="high">
-        <figcaption><strong>Christian Gabriel Candeloni</strong><span>Desenvolvedor full stack e backend júnior · Ijuí/RS</span></figcaption>
-      </figure>
-      <dl class="facts" aria-label="Resumo profissional">
-        <div><dt>Vaga</dt><dd>Desenvolvedor júnior, full stack ou backend</dd></div>
-        <div><dt>Local</dt><dd>Ijuí/RS e região, ou remoto</dd></div>
-        <div><dt>Formação</dt><dd>Ciência da Computação, UNIJUÍ · conclusão em 2026</dd></div>
-        <div><dt>Stack principal</dt><dd>Java, Spring Boot, Python, Django, React, TypeScript</dd></div>
-      </dl>
-    </section>
-    <section class="projects-section" id="projetos" aria-labelledby="projects-title">
-      <div class="wrap">
-        <div class="section-heading"><div><h2 id="projects-title">Projetos<span class="period">.</span></h2><p>Dois em produção, um feito no estágio e um de curso. Todos com código aberto.</p></div><a class="text-link" href="https://github.com/ChristianGCa?tab=repositories" target="_blank" rel="noopener noreferrer">Todos no GitHub <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M6 4h10v10"/></svg></a></div>
-        <article class="featured-project">
-          <div class="featured-info">
-            <p class="project-type">Projeto pessoal · Em produção</p><h3 class="featured-logo"><img src="img/nossoclima-logo-escuro.svg" width="404" height="72" alt="NossoClima"></h3>
-            <p>Previsão do tempo em português: busca de cidades, condições atuais e previsão de sete dias com dados da Open-Meteo. O fundo acompanha o clima da cidade e, pensando na LGPD, o navegador guarda apenas a última cidade consultada.</p>
-            <ul class="highlights" aria-label="Destaques técnicos do NossoClima">
-              <li>API em Fastify e front-end em React separados, ligados por rewrite na Vercel</li>
-              <li>Cache, rate limiting e controle de cota da API externa no Redis (Upstash)</li>
-              <li>Testes E2E, de acessibilidade e de LCP mobile (meta ≤ 2,5 s) com Playwright</li>
-              <li>CI com checagem de tipos, lint, cobertura mínima, auditoria de dependências e Gitleaks</li>
-              <li>Decisões e deploy documentados em ADR, specs e runbook</li>
-            </ul>
-            <ul class="tag-list" aria-label="Tecnologias do NossoClima"><li>React</li><li>Fastify</li><li>Redis</li><li>Vercel</li><li>Playwright</li></ul>
-            <div class="project-actions"><a class="button button-light" href="https://nossoclima.vercel.app/" target="_blank" rel="noopener noreferrer">Usar o NossoClima <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M6 4h10v10"/></svg></a><a class="project-source" href="https://github.com/ChristianGCa/nosso-clima" target="_blank" rel="noopener noreferrer">Ver código-fonte <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M6 4h10v10"/></svg></a></div>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-grid wrap">
+        <div class="hero-copy">
+          <p class="status">Buscando vaga júnior em backend</p>
+          <h1 id="hero-title">Christian Gabriel Candeloni</h1>
+          <p class="hero-description">Sou desenvolvedor backend júnior. No estágio na Mérito Engenharia de Software, criei em Java e Spring Boot o middleware que liga o sistema de chamados ao gerenciador de projetos da equipe. O chamado que pede desenvolvimento vira issue sem ninguém digitar de novo, e quem abriu acompanha o andamento. Atualmente, estudo Typescript e o ambiente Node.js e busco criar aplicações úteis e práticas.</p>
+          <div class="actions">
+            <a class="button" href="#projetos">Ver projetos</a>
+            <a class="link" href="mailto:christiangca.dev@gmail.com">christiangca.dev@gmail.com</a>
           </div>
-          <div class="editor-art"><img src="img/nossoclima.webp" width="1893" height="921" alt="Captura do NossoClima com as condições atuais em Los Angeles e a previsão de sete dias sobre um fundo de paisagem nublada."><img src="img/screen2.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Segunda captura do NossoClima."></div>
-        </article>
-        <div class="project-list">
-          <article class="project-row project-row-visual">
-            <div class="project-index">01 / Projeto pessoal · Em produção</div>
-            <div class="project-row-main">
-              <h3 class="project-title"><img src="img/puremd-logo.svg" width="40" height="40" alt="">Pure MD</h3>
-              <p>Editor Markdown que roda inteiro no navegador, com prévia em tempo real, GitHub Flavored Markdown, destaque de sintaxe e exportação para <code>.md</code>. Não tem backend, conta nem analytics.</p>
-              <ul class="highlights" aria-label="Destaques técnicos do Pure MD">
-                <li>HTML embutido não é executado, e links com protocolos perigosos são bloqueados</li>
-                <li>Imagens externas só carregam depois de um clique do usuário</li>
-                <li>O build roda os testes (Vitest e React Testing Library) antes de gerar os arquivos</li>
-              </ul>
-              <ul class="tag-list" aria-label="Tecnologias do Pure MD"><li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li><li>Vitest</li></ul>
-              <a class="row-app-link text-link" href="https://pure-md.vercel.app/" target="_blank" rel="noopener noreferrer">Usar o Pure MD <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M6 4h10v10"/></svg></a>
-            </div>
-            <figure class="project-preview"><img src="img/screen.webp" width="1914" height="933" loading="lazy" decoding="async" alt="Captura do Pure MD com o editor Markdown e a prévia lado a lado."></figure>
-            <a class="row-link" href="https://github.com/ChristianGCa/pure-md" target="_blank" rel="noopener noreferrer" aria-label="Ver Pure MD no GitHub"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M6 4h10v10"/></svg></a>
-          </article>
-          <article class="project-row">
-            <div class="project-index">02 / Estágio · Mérito Engenharia de Software</div>
-            <div class="project-row-main">
-              <h3>Desk2Agile</h3>
-              <p>Middleware em Spring Boot que integra o GLPI, onde os chamados são abertos, ao Taiga, onde a equipe organiza o desenvolvimento. Substituiu a criação manual de issues e o repasse do andamento a quem abriu o chamado.</p>
-              <ul class="highlights" aria-label="Destaques técnicos do Desk2Agile">
-                <li>Cria a issue no projeto certo do Taiga conforme a entidade e a categoria do chamado</li>
-                <li>Devolve ao GLPI o status da issue, visível para quem abriu o chamado</li>
-                <li>Webhooks autenticados por token Bearer e assinatura HMAC-SHA1</li>
-                <li>Roda em Docker, com healthcheck pelo Spring Boot Actuator</li>
-              </ul>
-              <ul class="tag-list" aria-label="Tecnologias do Desk2Agile"><li>Java 21</li><li>Spring Boot</li><li>Docker</li><li>Webhooks</li></ul>
-            </div>
-            <a class="row-link" href="https://github.com/ChristianGCa/Desk2Agile" target="_blank" rel="noopener noreferrer" aria-label="Ver Desk2Agile no GitHub"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M6 4h10v10"/></svg></a>
-          </article>
-          <article class="project-row project-row-visual">
-            <div class="project-index">03 / Projeto de curso</div>
-            <div class="project-row-main">
-              <h3>Sistema de Gestão de Estoque</h3>
-              <p>Aplicação web feita no curso Django Master, da PycodeBr: cadastro de marcas, categorias, fornecedores e produtos, registro de entradas e saídas e métricas de vendas.</p>
-              <ul class="highlights" aria-label="Destaques técnicos do Sistema de Gestão de Estoque">
-                <li>API REST com autenticação JWT para todos os recursos</li>
-                <li>Controle de acesso com o sistema de permissões do Django</li>
-              </ul>
-              <ul class="tag-list" aria-label="Tecnologias do Sistema de Gestão de Estoque"><li>Python</li><li>Django</li><li>API REST</li><li>Bootstrap</li></ul>
-            </div>
-            <figure class="project-preview"><img src="img/gestao.webp" width="1920" height="932" loading="lazy" decoding="async" alt="Tela do Sistema de Gestão de Estoque com métricas de vendas e lista de saídas de produtos."></figure>
-            <a class="row-link" href="https://github.com/ChristianGCa/sistema_gestao_estoque" target="_blank" rel="noopener noreferrer" aria-label="Ver Sistema de Gestão de Estoque no GitHub"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M6 4h10v10"/></svg></a>
-          </article>
+        </div>
+        <div class="profile">
+          <img src="img/perfil1.webp" width="1629" height="2001" alt="Retrato de Christian Gabriel Candeloni" fetchpriority="high">
+          <div class="profile-body">
+            <p class="profile-name"><strong>Christian Gabriel Candeloni</strong>Desenvolvedor backend júnior · Ijuí/RS</p>
+            <dl>
+              <div><dt>Vaga</dt><dd>Desenvolvedor júnior backend ou full stack</dd></div>
+              <div><dt>Local</dt><dd>Ijuí/RS e região, ou remoto</dd></div>
+              <div><dt>Formação</dt><dd>Ciência da Computação, UNIJUÍ · colação em março de 2027</dd></div>
+              <div><dt>Stack</dt><dd>Java, Spring Boot, APIs REST, Docker · estudando TypeScript</dd></div>
+            </dl>
+          </div>
         </div>
       </div>
     </section>
-    <section class="about-section" id="sobre" aria-labelledby="about-title">
+
+    <section class="projects wrap" id="projetos" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Projetos</h2>
+        <p>Um projeto do estágio, dois projetos publicados e um de curso. Todos com código aberto no <a class="link" href="https://github.com/ChristianGCa?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+      </div>
+
+      <article class="project project-desk">
+        <header class="project-head">
+          <p class="project-type"><b>01</b> Estágio · Mérito Engenharia de Software</p>
+          <h3><img class="logo-light" src="img/desk2agile-logo-claro.svg" width="946" height="200" alt="Desk2Agile"><img class="logo-dark" src="img/desk2agile-logo-escuro.svg" width="946" height="200" alt="Desk2Agile"></h3>
+        </header>
+        <div class="project-text">
+          <p>Middleware em Spring Boot que integra o GLPI, onde os chamados são abertos, ao Taiga, onde a equipe organiza o desenvolvimento. Substituiu a criação manual de issues e o repasse do andamento a quem abriu o chamado.</p>
+          <p class="tags"><span class="sr-only">Tecnologias: </span>Java 21 · Spring Boot · Docker · Webhooks</p>
+          <div class="actions"><a class="link" href="https://github.com/ChristianGCa/Desk2Agile" target="_blank" rel="noopener noreferrer">Ver código-fonte<span class="sr-only"> do Desk2Agile</span></a></div>
+        </div>
+        <ul class="highlights">
+          <li>Cria a issue no projeto certo do Taiga conforme a entidade e a categoria do chamado</li>
+          <li>Devolve ao GLPI o status da issue, visível para quem abriu o chamado</li>
+          <li>Webhooks autenticados por token Bearer e assinatura HMAC-SHA1</li>
+          <li>Roda em Docker, com healthcheck pelo Spring Boot Actuator</li>
+        </ul>
+        <figure class="flow" data-animate>
+          <div class="flow-board" role="img" aria-label="Diagrama do Desk2Agile. Um chamado aberto no GLPI chega por webhook ao middleware, que valida o token Bearer, escolhe o projeto e cria a issue no Taiga. Quando o status da issue muda, o Taiga avisa o middleware por webhook, que confere a assinatura HMAC-SHA1 e atualiza o status do chamado no GLPI.">
+            <div class="node">
+              <p class="node-name">GLPI <span>chamados</span></p>
+              <div class="ticket">
+                <p>Relatório não abre</p>
+                <p class="ticket-status">Status <span class="swap swap-glpi"><span>aguardando</span><span>em andamento</span></span></p>
+              </div>
+            </div>
+            <div class="wires">
+              <div class="wire wire-go"><span class="wire-label">webhook</span><i class="packet p1"></i></div>
+              <div class="wire wire-back"><span class="wire-label">API do GLPI</span><i class="packet p4"></i></div>
+            </div>
+            <div class="node node-mid">
+              <p class="node-name">Desk2Agile <span>Spring Boot</span></p>
+              <ol>
+                <li class="s1">Valida o token Bearer</li>
+                <li class="s2">Escolhe o projeto e cria a issue</li>
+                <li class="s3">Confere a assinatura HMAC-SHA1</li>
+                <li class="s4">Atualiza o chamado</li>
+              </ol>
+            </div>
+            <div class="wires">
+              <div class="wire wire-go"><span class="wire-label">API do Taiga</span><i class="packet p2"></i></div>
+              <div class="wire wire-back"><span class="wire-label">webhook</span><i class="packet p3"></i></div>
+            </div>
+            <div class="node">
+              <p class="node-name">Taiga <span>projetos</span></p>
+              <div class="ticket ticket-issue">
+                <p>Relatório não abre</p>
+                <p class="ticket-status">Status <span class="swap swap-taiga"><span>nova</span><span>em andamento</span></span></p>
+              </div>
+            </div>
+          </div>
+          <figcaption>O caminho de um chamado, com dados de exemplo. <button class="replay" type="button" hidden>Repetir animação</button></figcaption>
+        </figure>
+      </article>
+
+      <article class="project project-clima">
+        <fieldset class="gallery">
+          <legend class="sr-only">Capturas do NossoClima</legend>
+          <input type="radio" name="clima" id="clima-dia" checked><label for="clima-dia">Los Angeles, de dia</label>
+          <input type="radio" name="clima" id="clima-noite"><label for="clima-noite">Ijuí, com chuva</label>
+          <div class="gallery-frame">
+            <img src="img/nossoclima-dia.webp" width="1903" height="933" loading="lazy" decoding="async" alt="NossoClima com as condições atuais em Los Angeles e a previsão de sete dias sobre uma paisagem com céu limpo.">
+            <img src="img/nossoclima-noite.webp" width="1903" height="933" loading="lazy" decoding="async" alt="NossoClima com as condições atuais em Ijuí e a previsão de sete dias sobre uma paisagem noturna com chuva.">
+          </div>
+        </fieldset>
+        <div class="clima-text">
+          <header class="project-head">
+            <p class="project-type"><b>02</b> Projeto pessoal · Em produção</p>
+            <h3><img class="logo-light" src="img/nossoclima-logo-claro.svg" width="404" height="72" alt="NossoClima"><img class="logo-dark" src="img/nossoclima-logo-escuro.svg" width="404" height="72" alt="NossoClima"></h3>
+          </header>
+          <p>Previsão do tempo em português: busca de cidades, condições atuais e previsão de sete dias com dados da Open-Meteo. O navegador guarda apenas a última cidade consultada.</p>
+          <p class="tags"><span class="sr-only">Tecnologias: </span>React · TypeScript · Fastify · Redis · Vercel</p>
+          <div class="actions"><a class="button" href="https://nossoclima.vercel.app/" target="_blank" rel="noopener noreferrer">Usar o NossoClima</a><a class="link" href="https://github.com/ChristianGCa/nosso-clima" target="_blank" rel="noopener noreferrer">Ver código-fonte<span class="sr-only"> do NossoClima</span></a></div>
+        </div>
+        <ul class="highlights">
+          <li>Desenvolvido com agentes de IA a partir de especificações e critérios de aceite escritos por mim</li>
+          <li>API em Fastify e front-end em React, publicados na Vercel</li>
+          <li>Cache da API externa no Redis</li>
+          <li>CI com testes end-to-end e de acessibilidade (Playwright) e varredura de segredos</li>
+        </ul>
+      </article>
+
+      <article class="project project-solo project-puremd">
+        <img class="shot" src="img/screen.webp" width="1914" height="933" loading="lazy" decoding="async" alt="Captura do Pure MD com o editor Markdown e a prévia lado a lado.">
+        <div>
+          <header class="project-head">
+            <p class="project-type"><b>03</b> Projeto pessoal · Em produção</p>
+            <h3><img src="img/puremd-logo.svg" width="40" height="40" alt="">Pure MD</h3>
+          </header>
+          <p>Editor Markdown que roda inteiro no navegador, com prévia em tempo real, GitHub Flavored Markdown, destaque de sintaxe e exportação para <code>.md</code>. Não tem backend, conta nem analytics.</p>
+          <ul class="highlights">
+            <li>HTML embutido não é executado, e links com protocolos perigosos são bloqueados</li>
+            <li>Imagens externas só carregam depois de um clique do usuário</li>
+            <li>O build roda os testes (Vitest e React Testing Library) antes de gerar os arquivos</li>
+          </ul>
+          <p class="tags"><span class="sr-only">Tecnologias: </span>React · TypeScript · Vite · Tailwind CSS · Vitest</p>
+          <div class="actions"><a class="button" href="https://pure-md.vercel.app/" target="_blank" rel="noopener noreferrer">Usar o Pure MD</a><a class="link" href="https://github.com/ChristianGCa/pure-md" target="_blank" rel="noopener noreferrer">Ver código-fonte<span class="sr-only"> do Pure MD</span></a></div>
+        </div>
+      </article>
+
+      <article class="project project-solo project-estoque">
+        <img class="shot" src="img/gestao.webp" width="1920" height="932" loading="lazy" decoding="async" alt="Tela do Sistema de Gestão de Estoque com métricas de vendas e lista de saídas de produtos.">
+        <div>
+          <header class="project-head">
+            <p class="project-type"><b>04</b> Projeto de curso</p>
+            <h3>Sistema de Gestão de Estoque</h3>
+          </header>
+          <p>Aplicação web feita no curso Django Master, da PycodeBr: cadastro de marcas, categorias, fornecedores e produtos, registro de entradas e saídas e métricas de vendas.</p>
+          <ul class="highlights">
+            <li>API REST com autenticação JWT para todos os recursos</li>
+            <li>Controle de acesso com o sistema de permissões do Django</li>
+          </ul>
+          <p class="tags"><span class="sr-only">Tecnologias: </span>Python · Django · API REST · Bootstrap</p>
+          <div class="actions"><a class="link" href="https://github.com/ChristianGCa/sistema_gestao_estoque" target="_blank" rel="noopener noreferrer">Ver código-fonte<span class="sr-only"> do Sistema de Gestão de Estoque</span></a></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="about" id="sobre" aria-labelledby="about-title">
       <div class="wrap about-grid">
+        <h2 id="about-title">Sobre mim</h2>
         <div class="about-main">
-          <h2 id="about-title">Sobre mim<span class="period">.</span></h2>
-          <p>Estou concluindo Ciência da Computação na UNIJUÍ, com formatura prevista para 2026, e busco vaga de desenvolvedor júnior full stack ou backend, em Ijuí e região ou remota.</p>
+          <p>Concluí as disciplinas de Ciência da Computação na UNIJUÍ, com colação de grau em março de 2027, e busco vaga de desenvolvedor júnior backend ou full stack, em Ijuí e região ou remota.</p>
           <p>Minha experiência profissional é em backend: no estágio, trabalhei com webhooks, autenticação entre serviços, cache de sessões e tokens e deploy em container, integrando sistemas que a equipe já usava no dia a dia.</p>
-          <p>Nos projetos pessoais, uso React e TypeScript no front-end e sigo as práticas de um serviço em produção: testes automatizados, CI antes de cada deploy e decisões documentadas no próprio repositório.</p>
+          <p>Nos projetos pessoais, estou aprendendo o ecossistema TypeScript, com React no front-end. Trabalho com agentes de IA a partir de especificações e critérios de aceite, e mantenho testes automatizados e CI antes de cada deploy.</p>
         </div>
-        <div class="about-details">
-          <div class="detail-block"><h3>Formação</h3><p><strong>Ciência da Computação</strong> · conclusão em 2026<br>Universidade Regional do Noroeste do Estado do Rio Grande do Sul (UNIJUÍ)</p></div>
-          <div class="detail-block"><h3>Backend</h3><p>Java, Spring Boot, Python, Django, FastAPI, Node.js e Fastify</p></div>
-          <div class="detail-block"><h3>Front-end</h3><p>React, TypeScript, Vite e Tailwind CSS</p></div>
-          <div class="detail-block"><h3>Dados, infraestrutura e testes</h3><p>PostgreSQL, Redis, Docker, Linux, Git, GitHub Actions, Vercel, Vitest e Playwright</p></div>
-        </div>
+        <dl class="skills">
+          <div><dt>Formação</dt><dd><strong>Ciência da Computação</strong> · colação de grau em março de 2027<br>Universidade Regional do Noroeste do Estado do Rio Grande do Sul (UNIJUÍ)</dd></div>
+          <div><dt>Backend</dt><dd>Java, Spring Boot, APIs REST, webhooks, JUnit, Maven</dd></div>
+          <div><dt>Também trabalhei</dt><dd>Python, Django, React, TypeScript</dd></div>
+          <div><dt>Infraestrutura</dt><dd>Docker, Linux, Git</dd></div>
+          <div><dt>Estudando</dt><dd>Node.js</dd></div>
+        </dl>
       </div>
     </section>
-    <section class="contact-section wrap" id="contato" aria-labelledby="contact-title">
-      <div>
-        <h2 id="contact-title">Contato<span class="period">.</span></h2>
-        <p>Para vagas júnior full stack ou backend em Ijuí e região ou remotas, escreva para <a class="contact-email" href="mailto:christiangca.dev@gmail.com">christiangca.dev@gmail.com</a> ou fale comigo pelo LinkedIn.</p>
-      </div>
-      <div class="contact-actions">
-        <a class="button button-dark" href="mailto:christiangca.dev@gmail.com">Enviar e-mail <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M6 4h10v10"/></svg></a>
-        <a class="text-link" href="https://www.linkedin.com/in/christian-gabriel-candeloni/" target="_blank" rel="noopener noreferrer">LinkedIn <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M6 4h10v10"/></svg></a>
+
+    <section class="contact" id="contato" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Contato</h2>
+        <p>Para vagas júnior backend ou full stack em Ijuí e região ou remotas, escreva para <a class="link" href="mailto:christiangca.dev@gmail.com">christiangca.dev@gmail.com</a> ou fale comigo pelo LinkedIn.</p>
+        <div class="actions">
+          <a class="button" href="mailto:christiangca.dev@gmail.com">Enviar e-mail</a>
+          <a class="link" href="https://www.linkedin.com/in/christian-gabriel-candeloni/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
       </div>
     </section>
   </main>
