@@ -130,8 +130,8 @@
       <article class="project project-clima">
         <fieldset class="gallery">
           <legend class="sr-only">Capturas do NossoClima</legend>
-          <input type="radio" name="clima" id="clima-dia" checked><label for="clima-dia">Los Angeles, de dia</label>
-          <input type="radio" name="clima" id="clima-noite"><label for="clima-noite">Ijuí, com chuva</label>
+          <input type="radio" name="clima" id="clima-dia" checked><label for="clima-dia">Los Angeles, dia limpo</label>
+          <input type="radio" name="clima" id="clima-noite"><label for="clima-noite">Ijuí, noite com chuva</label>
           <div class="gallery-frame">
             <img src="img/nossoclima-dia.webp" width="1903" height="933" loading="lazy" decoding="async" alt="NossoClima com as condições atuais em Los Angeles e a previsão de sete dias sobre uma paisagem com céu limpo.">
             <img src="img/nossoclima-noite.webp" width="1903" height="933" loading="lazy" decoding="async" alt="NossoClima com as condições atuais em Ijuí e a previsão de sete dias sobre uma paisagem noturna com chuva.">
@@ -142,12 +142,11 @@
             <p class="project-type"><b>02</b> Projeto pessoal · Em produção</p>
             <h3><img class="logo-light" src="img/nossoclima-logo-claro.svg" width="404" height="72" alt="NossoClima"><img class="logo-dark" src="img/nossoclima-logo-escuro.svg" width="404" height="72" alt="NossoClima"></h3>
           </header>
-          <p>Previsão do tempo em português: busca de cidades, condições atuais e previsão de sete dias com dados da Open-Meteo. O navegador guarda apenas a última cidade consultada.</p>
+          <p>Previsão do tempo em português: busca de cidades, condições atuais e previsão de sete dias com dados da Open-Meteo. O navegador guarda apenas a última cidade consultada para facilitar a navegação.</p>
           <p class="tags"><span class="sr-only">Tecnologias: </span>React · TypeScript · Fastify · Redis · Vercel</p>
           <div class="actions"><a class="button" href="https://nossoclima.vercel.app/" target="_blank" rel="noopener noreferrer">Usar o NossoClima</a><a class="link" href="https://github.com/ChristianGCa/nosso-clima" target="_blank" rel="noopener noreferrer">Ver código-fonte<span class="sr-only"> do NossoClima</span></a></div>
         </div>
         <ul class="highlights">
-          <li>Desenvolvido com agentes de IA a partir de especificações e critérios de aceite escritos por mim</li>
           <li>API em Fastify e front-end em React, publicados na Vercel</li>
           <li>Cache da API externa no Redis</li>
           <li>CI com testes end-to-end e de acessibilidade (Playwright) e varredura de segredos</li>
