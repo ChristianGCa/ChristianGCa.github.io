@@ -70,3 +70,23 @@ const sections = new IntersectionObserver((entries) => {
   }
 }, { rootMargin: '-45% 0px -54% 0px' });
 document.querySelectorAll('main > section').forEach((section) => sections.observe(section));
+
+/* E-mail montado só no clique: o endereço não fica escrito no HTML nem inteiro aqui */
+const emailStatus = document.querySelector('.email-status');
+const emailAddress = () => [['christiangca', 'dev'].join('.'), ['gmail', 'com'].join('.')].join('\u0040');
+
+document.querySelector('[data-email="enviar"]').addEventListener('click', () => {
+  const address = emailAddress();
+  emailStatus.textContent = `Se o programa de e-mail não abrir, escreva para ${address}`;
+  location.href = `mailto:${address}`;
+});
+
+document.querySelector('[data-email="copiar"]').addEventListener('click', async () => {
+  const address = emailAddress();
+  try {
+    await navigator.clipboard.writeText(address);
+    emailStatus.textContent = `E-mail copiado: ${address}`;
+  } catch {
+    emailStatus.textContent = `Copie o endereço: ${address}`;
+  }
+});
